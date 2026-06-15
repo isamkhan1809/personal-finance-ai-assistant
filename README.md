@@ -206,6 +206,5 @@ ANTHROPIC_API_KEY=sk-ant-your-key-here
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=100&section=footer" />
 
-**Made with 💜 using Claude AI**
 
 </div>
